@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Yaletown Accounting</title>
+  <meta name="description" content="Get in touch with Yaletown Accounting to book a consultation for personal tax, US and cross-border filings, ITIN applications, or US gambling recovery.">
+  <meta property="og:title" content="Contact | Yaletown Accounting">
+  <meta property="og:description" content="Get in touch with Yaletown Accounting to book a consultation for personal tax, US and cross-border filings, ITIN applications, or US gambling recovery.">
+  <meta property="og:image" content="assets/social-share.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="assets/logo-mark.png">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-row">
+      <a class="wordmark" href="index.html"><img src="assets/logo-wordmark.png" alt="Yaletown Accounting" class="wordmark-img"></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <ul class="nav-links" id="primary-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a class="nav-cta" href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="tight">
+      <div class="container grid grid-2">
+        <div>
+          <span class="eyebrow">Contact</span>
+          <h1>Tell us about your situation</h1>
+          <p class="lede">Send a message and we'll follow up to schedule a consultation. During tax season, please expect a response within one business day.</p>
+
+          <div class="ledger">
+            <div class="ledger-row"><span class="num">&middot;</span><span class="label">Phone</span><span class="figure"><a href="tel:+16043517423">604-351-7423</a></span></div>
+            <div class="ledger-row"><span class="num">&middot;</span><span class="label">Email</span><span class="figure"><a href="mailto:hello@yaletownaccounting.com">hello@yaletownaccounting.com</a></span></div>
+            <div class="ledger-row"><span class="num">&middot;</span><span class="label">Office hours</span><span class="figure">Mon&ndash;Fri, 9am&ndash;5pm</span></div>
+            <div class="ledger-row"><span class="num">&middot;</span><span class="label">Address</span><span class="figure">202-1238 Homer Street<br>Vancouver, BC V6B 2Y5</span></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <form id="contact-form" action="#" method="post">
+            <div class="form-field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-field">
+              <label for="phone">Phone (optional)</label>
+              <input type="tel" id="phone" name="phone">
+            </div>
+            <div class="form-field">
+              <label for="topic">What can we help with?</label>
+              <select id="topic" name="topic">
+                <option value="personal-tax">Personal Tax</option>
+                <option value="cross-border">US &amp; Cross-Border</option>
+                <option value="itin">ITIN Application</option>
+                <option value="gambling">US Gambling Recovery</option>
+                <option value="business">Business</option>
+                <option value="other">Something else</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send message</button>
+            <p class="form-note" style="margin-top: var(--space-2);">This form doesn't send anywhere yet &mdash; see the note in contact.html on connecting it to email or a form service.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Yaletown Accounting</h4>
+        <p class="small">Personal tax, US and cross-border filings, ITIN applications, and US gambling recovery, based in Vancouver.</p>
+        <p class="small">202-1238 Homer Street<br>Vancouver, BC V6B 2Y5</p>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="contact.html">Get in touch</a></li>
+          <li><a href="tel:+16043517423">604-351-7423</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Yaletown Accounting. All rights reserved.</span>
+      <span><a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></span>
+    </div>
+  </footer>
+
+  <!--
+    IMPORTANT: this form does not send email yet. It has no backend.
+    Two simple ways to make it work, no server required:
+    1. Formspree (formspree.io) - free tier available. Sign up, get a form
+       endpoint, then set the <form> tag's action to that URL and method="POST".
+    2. Netlify Forms, if you host on Netlify - add a `netlify` attribute to
+       the <form> tag and Netlify handles the rest automatically.
+    See README.md in this folder for more detail.
+  -->
+
+  <script src="js/main.js"></script>
+</body>
+</html>
